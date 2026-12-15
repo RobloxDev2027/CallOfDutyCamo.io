@@ -1,5 +1,115 @@
 [
   {
+    "id": "official-mw4-2026-12-14-4fb5ba8",
+    "game": "MW4",
+    "date": "2026-12-14",
+    "title": "Official MW4 update · 2026-12-14",
+    "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+    "verified": true,
+    "auto": true,
+    "updatedAt": "2026-12-15T16:43:20+00:00",
+    "sections": [
+      {
+        "title": "Progression",
+        "points": [
+          "Fixed some issues where Prestige 10 challenges could fail to activate or track progress correctly"
+        ]
+      },
+      {
+        "title": "Ui/Ux",
+        "points": [
+          "Fixed an issue where reward names could overlap with reward images on the Resolution: Kill Event Leaderboard",
+          "Fixed an issue where the Combat Axe could appear upside down in the Weapon preview",
+          "Fixed an issue where the Natural Concealment Event displayed an unintended widget"
+        ]
+      },
+      {
+        "title": "Weapons",
+        "points": [
+          "Fixed an issue where the Hybrid AR Scope had incorrect ADS zoom and ADS speed penalty values",
+          "Fixed an issue where the Hybrid AR Scope had incorrect ADS zoom and ADS speed penalty values"
+        ]
+      },
+      {
+        "title": "Gameplay",
+        "points": [
+          "Fixed an issue where Specialist could reset Resupply charge timers",
+          "Fixed an issue where swapping Weapons while using Specialist could disable Lethal Reach's knife lunge",
+          "Fixed an issue where Private Match settings did not apply for disabling Sprint Assist and setting Tactical Sprint Activation to Double Tap"
+        ]
+      },
+      {
+        "title": "Han X20 Skybreaker Apex Attachment Adjustments",
+        "points": [
+          "20mm Airburst lethal explosion radius increased by 9.5%"
+        ]
+      },
+      {
+        "title": "Csg-35 Weapon Adjustments",
+        "points": [
+          "View and Gun Kick decreased by 6%"
+        ]
+      },
+      {
+        "title": "Warlord Weapon Adjustments",
+        "points": [
+          "Sprint to Fire Speed increased by 8%",
+          "Jog Speed increased by 1.1%",
+          "ADS Move Speed increased by 2.5%"
+        ]
+      },
+      {
+        "title": "Mosin-Nagant Harpoon Apex Attachment Adjustments",
+        "points": [
+          "ADS Move, Jog, and Strafe Speeds increased by 3.5%",
+          "Muzzle Velocity increased by 9%"
+        ]
+      },
+      {
+        "title": "Mar-9 Weapon Adjustments",
+        "points": [
+          "ADS In Time decreased from 330ms to 320ms",
+          "ADS Out Time decreased from 380ms to 370ms"
+        ]
+      },
+      {
+        "title": "Gameplay",
+        "points": [
+          "Closed various exploits",
+          "Closed various exploits",
+          "Fixed an issue where vehicles could spawn with unintended health or fuel levels"
+        ]
+      },
+      {
+        "title": "Progression",
+        "points": [
+          "Fixed an issue where players could fail to earn Joint Fire Event XP in DMZ",
+          "Fixed an issue where players could fail to earn Joint Fire Event XP in DMZ"
+        ]
+      },
+      {
+        "title": "Ui/Ux",
+        "points": [
+          "Fixed an issue where accessing the Battle Pass from the FOB could open an incorrect tab and prevent players from navigating the menu"
+        ]
+      },
+      {
+        "title": "Recently Addressed",
+        "points": [
+          "Fixed an issue where the M4's 5.56 NATO High Velocity Ammunition Attachment did not appear locked when the M16 Apex Attachment was equipped, allo…",
+          "Fixed an issue where the M4's 5.56 NATO High Velocity Ammunition Attachment did not appear locked when the M16 Apex Attachment was equipped, allo…",
+          "Fixed a visual issue where Decals and Stickers applied to the Cronen Osprey’s “Digital Drifter” Weapon Blueprint could incorrectly appear on the…"
+        ]
+      },
+      {
+        "title": "Live Issues",
+        "points": [
+          "Track live issues on our official Trello board and follow CODUpdates for the latest news"
+        ]
+      }
+    ]
+  },
+  {
     "id": "official-warzone-2026-12-07-ca032c6",
     "game": "Warzone",
     "date": "2026-12-07",

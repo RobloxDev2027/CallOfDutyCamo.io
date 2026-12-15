@@ -1,7 +1,156 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-14T22:24:41+00:00",
+  "checkedAt": "2026-12-15T16:43:27+00:00",
   "entries": [
+    {
+      "id": "ee55909938909d66f23c",
+      "date": "2026-12-14",
+      "title": "Gameplay",
+      "game": "MW4",
+      "categories": [
+        "Gameplay & fixes"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "d2d34511a78312578e8f",
+      "date": "2026-12-14",
+      "title": "Han X20 Skybreaker Apex Attachment Adjustments",
+      "game": "MW4",
+      "categories": [
+        "Weapons & balance"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "c78d426840381a1e9a77",
+      "date": "2026-12-14",
+      "title": "Recently Addressed",
+      "game": "MW4",
+      "categories": [
+        "Weapons & balance",
+        "Gameplay & fixes"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "c6ab63d21e3b5cd7cfdd",
+      "date": "2026-12-14",
+      "title": "Live Issues",
+      "game": "MW4",
+      "categories": [
+        "General"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "bcc84e1ff3ce832db8a4",
+      "date": "2026-12-14",
+      "title": "Ui/Ux",
+      "game": "MW4",
+      "categories": [
+        "Seasons & events",
+        "Settings & interface",
+        "Gameplay & fixes"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "b4e5ef3fb23ce05d4be7",
+      "date": "2026-12-14",
+      "title": "Csg-35 Weapon Adjustments",
+      "game": "MW4",
+      "categories": [
+        "Weapons & balance"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "755b2ada9ea1e8385de1",
+      "date": "2026-12-14",
+      "title": "Warlord Weapon Adjustments",
+      "game": "MW4",
+      "categories": [
+        "Weapons & balance"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "6b69328ce60e4d9498d3",
+      "date": "2026-12-14",
+      "title": "Progression",
+      "game": "MW4",
+      "categories": [
+        "Seasons & events",
+        "Modes & playlists",
+        "Gameplay & fixes"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "4da6d6b249ad5b4cc504",
+      "date": "2026-12-14",
+      "title": "Mosin-Nagant Harpoon Apex Attachment Adjustments",
+      "game": "MW4",
+      "categories": [
+        "Weapons & balance"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "2f7c1fe486eacfe53cef",
+      "date": "2026-12-14",
+      "title": "Weapons",
+      "game": "MW4",
+      "categories": [
+        "Weapons & balance",
+        "Gameplay & fixes"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
+    {
+      "id": "2295fba93474ba82106e",
+      "date": "2026-12-14",
+      "title": "Mar-9 Weapon Adjustments",
+      "game": "MW4",
+      "categories": [
+        "Weapons & balance"
+      ],
+      "source": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+      "kind": "Patch",
+      "detail": "Official MW4 update · 2026-12-14",
+      "patchId": "official-mw4-2026-12-14-4fb5ba8"
+    },
     {
       "id": "e08e16363464269bfca6",
       "date": "2026-12-07",

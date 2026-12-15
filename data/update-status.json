@@ -1,18 +1,18 @@
 {
-  "lastCheckedAt": "2026-12-14T22:24:33+00:00",
-  "lastSuccessfulAt": "2026-12-14T22:24:33+00:00",
+  "lastCheckedAt": "2026-12-15T16:43:20+00:00",
+  "lastSuccessfulAt": "2026-12-15T16:43:20+00:00",
   "activeSourcesHealthy": true,
-  "latestPatchDate": "2026-12-07",
-  "patchCount": 72,
+  "latestPatchDate": "2026-12-14",
+  "patchCount": 73,
   "hubChecked": true,
   "discoveredSources": 12,
-  "newEntries": 0,
+  "newEntries": 1,
   "sources": [
     {
       "game": "MW4",
       "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
       "status": "ok",
-      "datedSections": 13
+      "datedSections": 14
     },
     {
       "game": "Warzone",
